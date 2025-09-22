@@ -1,6 +1,9 @@
 # Cafefinder
  cafe review and find cafe spots 
 
+Architecture:
+https://docs.google.com/document/d/1ivu7dS9uvGthM43UL3YgJyi0VvY_1LW7LcD-8FbCpC0/edit?usp=sharing
+
 
 ## Quick implementation recommendations (tech stack)
 Frontend: React + React Native or Flutter (single codebase)
